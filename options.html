@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Swiggy Expenses - Settings</title>
+  <style>
+    body { font-family: 'Proxima Nova', sans-serif; padding: 20px; max-width: 600px; margin: 0 auto; color: #3d4152; }
+    h1 { color: #fc8019; border-bottom: 2px solid #e9e9eb; padding-bottom: 10px; }
+    .setting { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); margin-top: 20px; }
+    h3 { margin-top: 0; }
+    button { background: #fc8019; color: white; border: none; font-weight: bold; padding: 10px 15px; cursor: pointer; border-radius: 4px; }
+    button:hover { opacity: 0.9; }
+    button.danger { background: #e03546; }
+  </style>
+</head>
+<body style="background-color: #f7f7f7;">
+  <h1>Settings</h1>
+  <div class="setting">
+    <h3>Data Management</h3>
+    <p>Clear all saved Swiggy order data. This cannot be undone.</p>
+    <button id="clearData" class="danger">Clear All Data</button>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
